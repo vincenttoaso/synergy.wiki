@@ -1,3 +1,3 @@
 Welcome to the dschool wiki!
 
-Foundations
+[Foundations](https://github.com/vincenttoaso/dschool/wiki/Foundations)
