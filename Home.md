@@ -4,4 +4,3 @@ Welcome to the dschool wiki!
 
 
 
-# Democratization of data
